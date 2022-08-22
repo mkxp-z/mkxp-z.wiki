@@ -52,7 +52,7 @@ start .
 
 First, install the tools necessary to build all the dependencies:
 
-### **Ubuntu 18.04**
+**Ubuntu 18.04**
 ```bash
 sudo apt install git build-essential cmake autoconf automake libtool pkg-config ruby bison zlib1g-dev libbz2-dev xorg-dev lib32z1 libgl1-mesa-dev libasound2-dev python3-pip libpulse-dev
 
@@ -60,7 +60,7 @@ sudo apt install git build-essential cmake autoconf automake libtool pkg-config 
 sudo python3 -m pip install meson==0.57.2 ninja==1.10.2
 ```
 
-### **Ubuntu 20.04** <sup>(needs to be updated, sorry)</sup>
+**Ubuntu 20.04** <sup>(needs to be updated, sorry)</sup>
 ```bash
 sudo apt install git build-essential cmake meson autoconf automake libtool pkg-config ruby bison zlib1g-dev libbz2-dev xorg-dev libgl1-mesa-dev libasound2-dev libpulse-dev
 ```
@@ -133,6 +133,8 @@ xdg-open .
 
 # macOS
 
+## Preparation
+
 Follow this process to set up the Xcode project:
 
 1. Get **Xcode**. The full thing, not just the command line tools. [You can get the current version from the App Store](https://apps.apple.com/us/app/xcode/id497799835?mt=12), or [you can get an older version from Apple's archives](https://xcodereleases.com) if your machine does not support the newest version.
@@ -159,16 +161,15 @@ Next, you should only need to run the setup script:
 
 > *There is also a script named `setup.command` in the parent directory. Running that or opening it through the Finder achieves the same effect.*
 
-Now you've got all that done, the rest is pretty simple.
+Now you've got all that done, the rest is pretty simple. The repository has been cloned into your Documents folder, so you can either go there yourself, or type this last thing into the terminal: `open ~/Documents/mkxp-z`.
 
 ## Building mkxp-z
 
 ### for Debugging
 
-1. The repository has been downloaded to your Documents folder, so you can either go there yourself, or type this last thing into the terminal: `open ~/Documents/mkxp-z`.
-2. Open the Xcode project, and open the **Schemes** menu in the title bar.
-3. Select the scheme that is most relevant to you, as described on the *Build Configuration* page.
-4. Now, you can run the app by clicking the debug icon on either Xcode's sidebar, or your Touch Bar (if you have one).
+1. Open the Xcode project, and open the **Schemes** menu in the title bar.
+2. Select the scheme that is most relevant to you, as described on the *Build Configuration* page.
+3. Now, you can run the app by clicking the debug icon on either Xcode's sidebar, or your Touch Bar (if you have one).
 
 ### for Release
 
@@ -176,7 +177,7 @@ Now you've got all that done, the rest is pretty simple.
 2. Once it has finished building the program, click **Distribute App** in the right sidebar, followed by **Copy App** in the prompt that appears. Save it anywhere you like.
 3. That's it. You can find the app wherever you told Xcode to export it.
 
-### Where do I put my files?
+## Where do I put my files?
 
 Game files should go into the `Contents/Game` subfolder of the app.
 
