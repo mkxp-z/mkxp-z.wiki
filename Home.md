@@ -21,7 +21,7 @@ On top of the benefits already presented by mkxp compared to regular RPG Maker (
 * Win32API as an FFI, regardless of operating system or Ruby version used
 * Many extensions on top of the RGSS API
 * Optional support for Steam achievements
-* You can use (most of) the Ruby 3 standard library!
+* You can use (most of) the Ruby 3 standard library! Threads are usable now, too
 * code written by an insane fox with nothing better to do than spend over a thousand hours figuring out how to fix a decade-old engine that runs two-decade old games they don't even care about very much
 * n̶o̴,̴ ̴i̷'̷m̴ ̴n̶o̸t̶ ̵o̴k̴
 
