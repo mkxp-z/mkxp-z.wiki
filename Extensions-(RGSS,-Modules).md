@@ -117,16 +117,16 @@ ls_x, ls_y = Input::Controller.axes_left # What is the position of the left stic
 
 # Graphics
 
-+ You may automatically resize the window based on the internal width and height by using the `.scale` property. It accepts values between `0.5` and `4` (but you should only ever need up to `2`).
++ You may automatically resize the window based on the internal width and height by using the `.scale/.scale=` property. It accepts values between `0.5` and `4` (but you should only ever need up to `2`).
 + For more fine control, you can use `.resize_window(width: Integer, height: Integer[, center: Boolean = false])`. This will resize the window to any size you want. If `center` is set to true, the window will be centered on the screen as well.
-+ Set and unset fullscreen state by setting `.fullscreen` to `true` or `false`.
++ Set and unset fullscreen state by setting `.fullscreen/.fullscreen=` to `true` or `false`.
 + `.center` will move the window to the center of the screen.
 + Important enough to mention: Because most VX Ace functions are now available to XP and VX modes by default, you can use `.resize_screen` to change the internal screen size and available drawing area.
 + Certain settings can be adjusted by setting these properties to `true` or `false`:
-  + `.fixed_aspect_ratio`
-  + `.smooth_scaling`
-  + `.integer_scaling`
-  + `.last_mile_scaling`
+  + `.fixed_aspect_ratio/.fixed_aspect_ratio=`
+  + `.smooth_scaling/.smooth_scaling=`
+  + `.integer_scaling/.integer_scaling=`
+  + `.last_mile_scaling/.last_mile_scaling=`
   
 ## `Graphics.play_movie`
 
