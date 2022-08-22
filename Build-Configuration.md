@@ -6,7 +6,6 @@ All of these options can be applied to `meson build` or `meson configure` to cus
 
 Make sure to check [Meson's info on build options.](https://mesonbuild.com/Builtin-options.html)
 
-The macOS build uses Xcode instead of meson; you will have to modify its own settings through the .xcconfig files and Xcode's UI, aside from setting up Steam as described in its own section.
 
 | Option              | Type    | Description                                                                                  | Default         |
 | :------------------ | :------ | :------------------------------------------------------------------------------------------- | :-------------- |
