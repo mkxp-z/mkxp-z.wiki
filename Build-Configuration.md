@@ -26,7 +26,7 @@ Make sure to check [Meson's info on build options.](https://mesonbuild.com/Built
 
 # macOS (Xcode)
 
-The setup for Xcode does not currently offer for changing many settings outside of editing the settings through Xcode's own UI. For the most part, the only "easily-changed" settings are the targets, of which there are four:
+The setup for Xcode does not currently offer for changing many settings outside of editing the settings through Xcode's own UI. For the most part, the only "easily-changed" settings are the schemes, of which there are four:
 
 | Target            | Result                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------ |
