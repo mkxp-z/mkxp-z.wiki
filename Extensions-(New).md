@@ -7,7 +7,7 @@ The `System` module contains functions and constants that don't fit in many othe
 * `.data_directory` returns the assigned directory for saving data. This will be in `%APPDATA%` on Windows, `$HOME/Application Support` on macOS, or `$HOME/.local/share` on Linux.
 * `.window_title/.window_title=(str: String)` gets and sets the window's title to `str` respectively.
 * `.launch(cmd: String[, args: Array[String]])`  opens the path or link address with the user's default program. For instance, `System.launch("https://www.google.com")` would open Google in the default web browser, `System.launch(System.data_directory)` would open the game's save folder in the file explorer, and `System.launch("log.txt")` would open a plaintext file using whatever the user has assigned to open plaintext files with. On Windows and macOS you can also optionally supply `args` for programs. Raises an `MKXPError` if it fails for whatever reason.
-* `.user_language` returns the user's locale as a string (e.g. "en\_US")
+* `.user_language` returns the user's locale as a string (e.g. "en\_US"). This might be empty on Linux.
 * `.game_title` returns the game's title.
 *  `.show_settings` displays the settings (keybind) menu.
 
