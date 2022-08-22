@@ -111,12 +111,12 @@ This is basically for anyone who ever thinks "Look, I just want to send a POST..
 
 JSON and HTTP support are built on top of [json5pp](https://github.com/kimushu/json5pp) and [cpp-httplib](https://github.com/yhirose/cpp-httplib) respectively. All functions can raise `MKXPError` if something goes wrong.
 
-#### JSON
+## JSON
 
 * `HTTPLite::JSON.stringify(obj: Object)` takes one object as an argument, transforming it into a JSON string. Accepts `Nil`, `Float`, `Integer`, `String`, `Array`, `Boolean` and `Hash`.
 * `HTTPLite::JSON.parse(str: String)` takes one JSON string as an argument, transforming it back into its Ruby equivalent.
 
-#### HTTP
+## HTTP
 
 The HTTP methods all return a hash as a response. This hash contains 3 members \(at the moment\):
 
