@@ -128,7 +128,7 @@ ls_x, ls_y = Input::Controller.axes_left # What is the position of the left stic
   + `.integer_scaling`
   + `.last_mile_scaling`
   
-### `Graphics.play_movie`
+## `Graphics.play_movie`
 
 mkxp-z had support for video playback contributed a while back. The function is back, and available on all RGSS versions as with most of the other version-exclusive APIs.
 
