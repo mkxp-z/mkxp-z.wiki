@@ -29,17 +29,19 @@ The macOS build uses Xcode instead of meson; you will have to modify its own set
 
 The setup for Xcode does not currently offer for changing many settings outside of editing the settings through Xcode's own UI. For the most part, the only "easily-changed" settings are the targets, of which there are four:
 
-| Target            | Result                                                                                           |
-| ----------------- | ------------------------------------------------------------------------------------------------ |
-| Intel             | Builds mkxp-z only for Intel devices.                                                            |
-| Intel (Steam)     | Builds mkxp-z only for Intel devices, including support for Steam.                               |
-| Universal         | Builds mkxp-z for both Intel and Apple Silicon devices.                                          |
-| Universal (Steam) | Builds mkxp-z for both Intel and Apple Silicon devices, including support for Steam<sup>*</sup>. |
+| Target            | Result                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------ |
+| Intel             | Builds mkxp-z only for Intel devices.                                                |
+| Intel (Steam)     | Builds mkxp-z only for Intel devices, including support for Steam.                   |
+| Universal         | Builds mkxp-z for both Intel and Apple Silicon devices.                              |
+| Universal (Steam) | Builds mkxp-z for both Intel and Apple Silicon devices, including support for Steam. |
 
-<sup>* <i>requires Steamworks SDK v1.53a or newer</i></sup>
+Building Universal binaries requires Xcode 12. Any versions below that can still build for Intel.
 
-## Steam
+#### Steam
 
-To build with Steam, you must download the SDK yourself and place its `sdk` folder within `macos/Dependencies/Frameworks/steam`. When you run `setup.command` later, it'll set it up for you.
+To build with Steam, you must [download the SDK](https://partner.steamgames.com/downloads/steamworks_sdk.zip) yourself and place its `sdk` folder within `macos/Dependencies/Frameworks/steam`. When you run `setup.command` later, it'll set it up for you. If you've already run `setup.command` once, you can just run it again after placing the folder.
 
-If you've already run `setup.command` once, you can just run it again after placing the folder.
+Building Universal binaries with Steam support requires v1.52 or newer of the Steamworks SDK.
+
+You probably also want to inspect `steamshim.xcconfig` and `steam_appid.txt` within the `macos/config` folder.
