@@ -15,6 +15,7 @@ The repo's kind of a mess on account of the way I do stuff (write on macOS becau
 On top of the benefits already presented by mkxp compared to regular RPG Maker (better performance, support for require and backticks, multiplatform...) mkxp-z provides:
 
 * Lots of bugfixes
+* Most functions exclusive to VX and/or VX Ace are available regardless of the RGSS flavor you are using
 * A much easier, janky, but still easier way to build that won't make you tear your hair out on Windows or macOS
 * Supports Ruby 1.8.7, 1.9.3, 2.7-3.1. I only actively test >=3.0, though. I may or may not have messed up some preprocessor defines since I added 1.8 and 1.9. 
 * Support for modern releases of macOS, Apple Silicon and Metal (toggleable and preferred on Intel, default on ARM64)
