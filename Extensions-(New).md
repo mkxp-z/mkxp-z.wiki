@@ -172,3 +172,26 @@ SteamLite.set_achievement 'YOUR_ACH_ID_HERE'
 # Send changes to server and display achievement notifications
 SteamLite.store_stats
 ```
+
+# The Ruby Standard Library
+
+If you built mkxp-z with Ruby 3 and using the build scripts, you have the option of using the Ruby stdlib in a completely static manner (besides the Ruby library itself). On macOS, the standard library is already included in the app bundle and in Ruby's load path by default. You can just skip to `require`ing things. On Linux and Windows, a folder containing it is given along with the release builds, but it is not in the load path by default. You have to add it yourself:
+
+```rb
+# Assuming the folder is in the same directory as the executable,
+# and it's named "3.1.0"
+$:.push(File.join(Dir.pwd, "3.1.0")) unless System.is_mac?
+
+# Now you can require stuff in it:
+require 'stringio'
+require 'yaml'
+```
+
+Not everything is present, but a bunch of things are.
+
+Also, any extension that is written entirely in C can be `require`d without the rest of the standard library. For example, this will just work regardless of whether you have the stdlib loaded or not:
+
+```ruby
+require 'zlib' # You should do this if you use Zlib at all, which you probably do
+require 'socket'
+```
