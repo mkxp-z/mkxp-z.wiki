@@ -8,7 +8,7 @@ So I did my best to fix that, and I did pretty well, I think. I worked on it wit
 
 That being said, it's still MKXP, so it's pretty much in a state of endless beta, especially since I don't really have a good reason to keep working on it after I satisfied my own curiosity. It seems to work well enough -- definitely better than base mkxp -- and I don't have much else I'd like to add or fix. I feel like the only big way I could improve upon it now is to redo it from scratch.
 
-The repo's kind of a mess on account of the way I do stuff (write on macOS because that's where working on it is the most pleasant, slap duct tape on everything else to fix them later), mkxp being fussy to work with in general, having transferred to Gitlab for a while and then transferring back, and my own lack of caring how bad it looks, but hey, it works.
+The repo's kind of a mess on account of the way I do stuff (write on macOS because that's where working on it is the most pleasant, slap duct tape on everything else to fix them later), mkxp being fussy to work with in general, having transferred to Gitlab for a while and then transferring back, and my own lack of caring how bad it looks, but hey, it works. For being a disorganized single individual trying to support three different operating systems, I think I did okay.
 
 # So what all is new?
 
