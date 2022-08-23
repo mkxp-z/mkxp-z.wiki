@@ -66,7 +66,7 @@ The `CFG` module (currently) has three functions:
   + the default `mkxp.json` in the game's directory, if it exists
   + program defaults
   + if a value cannot be found in any of these, the function returns nil
-+ `.[]=(key: String, val: Object)` stores the value `val` into `key`. `val` can be any object mkxp-z built-in JSON binding (the same as `HTTPLite::JSON`) can process. All changes are stored in the user configuration (the default one may be somewhere that is not writable, like Program Files on Windows, or in an undesirable location like the inside of the app bundle on macOS). Every change is written immediately.
++ `.[]=(key: String, val: Object)` stores the value `val` into `key`. `val` can be any object mkxp-z's built-in JSON binding (the same as `HTTPLite::JSON`) can process. All changes are stored in the user configuration (the default one may be somewhere that is not writable, like Program Files on Windows, or in an undesirable location like the inside of the app bundle on macOS). Every change is written immediately.
 + `.to_h` returns every recorded value in the config as a hash.
 
 You can also store custom values freely. This way, you can finally store game values (like, most importantly, options) without having to rely on an annoying binary-only format like Marshal.
@@ -91,7 +91,7 @@ Win32API was actually a really dead simple extension, so I wrote my own version 
 
 I'll assume you already know how Win32API works, so I'll skip telling you that bit and stick to what's different.
 
-+ Something extremely important to remember is that, in MKXP, the Ruby scripts are not run from the main thread. There are some functions that just don't work the way you expect \(or at all\) because of this -- Notably, anything involve window handling, generally.
++ Something extremely important to remember is that, in MKXP, the Ruby scripts are not run from the main thread. There are some functions that just don't work the way you expect \(or at all\) because of this -- Notably, anything involving window handling, generally.
 
 + If mkxp-z is built as a 64-bit application, 32-bit DLLs will not work. Judging by how hacky some RGSS 'libraries' tended to be though, this is probably a good thing, since they'd just crash the program anyway.
 
