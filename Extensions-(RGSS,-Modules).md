@@ -21,7 +21,7 @@ This enables you to store any kind of data you want within archives or paths loa
 
 mkxp-z has four new functions that mirror the normal input functions: `.pressex?`, `.triggerex?`, `.repeatex?`, and `.releaseex?`. These can be used in two ways:
 1. By using [Windows Virtual-Key codes](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes), or
-2. the names of [SDL scancodes](https://wiki.libsdl.org/SDL_Scancode?highlight=%28%5CbCategoryEnum%5Cb%29%7C%28CategoryKeyboard%29), as symbols (minus the `SDL_` prefix).
+2. the names of [SDL scancodes](https://wiki.libsdl.org/SDL_Scancode?highlight=%28%5CbCategoryEnum%5Cb%29%7C%28CategoryKeyboard%29), as symbols (minus the `SDL_SCANCODE_` prefix).
    
 ```rb
 # Microsoft VKey-codes
