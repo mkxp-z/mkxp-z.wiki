@@ -95,7 +95,9 @@ I'll assume you already know how Win32API works, so I'll skip telling you that b
 
 + If mkxp-z is built as a 64-bit application, 32-bit DLLs will not work. Judging by how hacky some RGSS 'libraries' tended to be though, this is probably a good thing, since they'd just crash the program anyway.
 
-+ It runs on Linux and macOS. This doesn't mean you can run Windows libraries on those platforms. It _does_ mean that you can use libraries built for each respective platform \(shared objects with linux, .dylibs and frameworks on macOS\).
+* I've only checked that it works on x86_64 and ARM64 platforms (fastcalls, the compiler default) and 32-bit Windows (cdecl, stdcall). Anything else and you're probably on your own.
+
++ It runs on Linux and macOS. This doesn't mean you can run Windows libraries on those platforms, nor can you access any of the typical Windows APIs. This class isn't Wine. It _does_ mean, though, that you can use libraries built for each respective platform \(shared objects with linux, .dylibs and frameworks on macOS\), so if you want to use libraries that are already cross-platform or you want to write your own, it should be fine.
 
 * 10 maximum arguments instead of 16. You'll probably never even make it to 10. Can be freely changed in source if you so desire.
   
