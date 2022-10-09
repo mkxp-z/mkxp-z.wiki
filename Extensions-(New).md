@@ -67,7 +67,7 @@ The `CFG` module (currently) has three functions:
   + program defaults
   + if a value cannot be found in any of these, the function returns nil
 + `.[]=(key: String, val: Object)` stores the value `val` into `key`. `val` can be any object mkxp-z's built-in JSON binding (the same as `HTTPLite::JSON`) can process. All changes are stored in the user configuration (the default one may be somewhere that is not writable, like Program Files on Windows, or in an undesirable location like the inside of the app bundle on macOS). Every change is written immediately.
-+ `.to_h` returns every recorded value in the config as a hash.
++ `.to_hash` returns every recorded value in the config as a hash.
 
 You can also store custom values freely. This way, you can finally store game values (like, most importantly, options) without having to rely on an annoying binary-only format like Marshal.
 
