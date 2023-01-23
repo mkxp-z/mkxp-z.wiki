@@ -52,7 +52,10 @@ start .
 
 First, install the tools necessary to build all the dependencies:
 
-**Ubuntu 18.04**
+**Ubuntu**
+
++ *18.04*
+
 ```bash
 sudo apt install git build-essential cmake autoconf automake libtool pkg-config ruby bison zlib1g-dev libbz2-dev xorg-dev lib32z1 libgl1-mesa-dev libasound2-dev python3-pip libpulse-dev
 
@@ -60,7 +63,17 @@ sudo apt install git build-essential cmake autoconf automake libtool pkg-config 
 sudo python3 -m pip install meson==0.57.2 ninja==1.10.2
 ```
 
-**Ubuntu 20.04** <sup>(needs to be updated, sorry)</sup>
++ *20.04*
+
+```bash
+sudo apt install git build-essential cmake autoconf automake libtool pkg-config ruby bison zlib1g-dev libbz2-dev xorg-dev libgl1-mesa-dev libasound2-dev libpulse-dev python3-pip
+
+# Meson from apt is too old, but also be sure not to get one too new
+sudo python3 -m pip install meson==0.57.2 ninja==1.10.2
+```
+
++ *22.04*
+
 ```bash
 sudo apt install git build-essential cmake meson autoconf automake libtool pkg-config ruby bison zlib1g-dev libbz2-dev xorg-dev libgl1-mesa-dev libasound2-dev libpulse-dev
 ```
