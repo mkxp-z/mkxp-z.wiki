@@ -20,7 +20,7 @@ The `System` module contains functions and constants that don't fit in many othe
 
 ### Telling Time
 
-* `.uptime` returns the amount of time passed since the application was started (in microseconds). Also aliased as `.delta`, its old name. This is also not affected by the system clock, so if you need to measure a span of time accurately and `Time.now` is not good enough, use this.
+* `.uptime` returns the amount of time passed since the application was started (in seconds). The value is a float with the precision of microseconds, and is also not affected by the system clock, so if you need to measure a span of time accurately and `Time.now` is not good enough, use this.
 
 ### Platform Detection
 
