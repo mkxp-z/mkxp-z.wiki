@@ -15,6 +15,21 @@ stuff = load_data("regular_data/sometext.txt", false)
 
 This enables you to store any kind of data you want within archives or paths loaded with `System.mount`.
 
+# Audio
+
+mkxp-z can play multiple BGM tracks at once. to enable this functionality, just raise the `BGMTrackCount` setting in the JSON configuration to however many tracks you think you'll need.
+
+Each BGM function now has an additional optional argument that indicates which track you want it to operate upon. This value is zero-indexed, compared to the one-indexed value in the JSON, so if you ask for 4 tracks, you can use 0-3 as track values.
+
+When no track is given (`nil` or nothing provided), track 0 will be assumed. `bgm_play`, `bgm_stop`, and `bgm_fade` will automatically stop/fade all other currently playing tracks in this case. If a track is given, on the other hand, these functions will operate on that track specifically, not affecting any others.
+
+Two new functions were added to control BGM volume at any point in time, as well:
+
++ `.bgm_volume([track: Integer])`  returns current volume levels, in values from 0 to 100.
++ `.bgm_set_volume(vol: Integer[, track: Integer])` sets current volume levels, using a value from 0 to 100.
+
+If a track is provided, then these functions use values specific to the given channel. Otherwise, these two functions use a multiplier that is applied across every track. This way, you can either control the entire BGM "bus" as a whole, or adjust specific sections of the BGM that you wish to be audible.
+
 # Input
 
 ## Detecting Key States
@@ -181,6 +196,6 @@ You may also use `Graphics.snap_to_bitmap.to_file(path: String)`. They do the sa
 
 ## Telling Time
 
-`.delta` returns the amount of time passed since the last call to `Graphics.update`. Time is, as usual, in microseconds, so if you are running at 60FPS then you should expect a value around 16k.
+`.delta` returns the amount of time passed since the last call to `Graphics.update`. Time is, as usual, in seconds, so if you are running at 60FPS then you should expect a value around 0.016.
 
 You can get the "real" current framerate with `Graphics.average_frame_rate`. This is measured based on how long it took the past several calls to Graphics.update to come through, including running all of your code, so it's more accurate in general than normal mkxp's FPS counter. It's the same number you see when you press `F2` or on your Touch Bar, only as a Float, and unrounded.
