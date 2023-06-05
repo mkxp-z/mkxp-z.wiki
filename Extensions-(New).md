@@ -191,9 +191,4 @@ require 'yaml'
 
 Not everything is present, but a bunch of things are.
 
-Also, any extension that is written entirely in C can be `require`d without the rest of the standard library. For example, this will just work regardless of whether you have the stdlib loaded or not:
-
-```ruby
-require 'zlib' # You should do this if you use Zlib at all, which you probably do
-require 'socket'
-```
+Also, any extension that is written entirely in C can be `require`d without the rest of the standard library. `socket` and `zlib` (the latter of which is already imported by default) are examples of these.
