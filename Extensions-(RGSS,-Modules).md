@@ -25,8 +25,8 @@ When no track is given (`nil` or nothing provided), track 0 will be assumed. `bg
 
 Two new functions were added to control BGM volume at any point in time, as well:
 
-+ `.bgm_volume([track: Integer])`  returns current volume levels, in values from 0 to 100.
-+ `.bgm_set_volume(vol: Integer[, track: Integer])` sets current volume levels, using a value from 0 to 100.
++ `.bgm_volume([track: Integer|Nil])`  returns current volume levels, in values from 0 to 100.
++ `.bgm_set_volume(vol: Integer[, track: Integer|Nil])` sets current volume levels, using a value from 0 to 100.
 
 If a track is provided, then these functions use values specific to the given channel. Otherwise, these two functions use a multiplier that is applied across every track. This way, you can either control the entire BGM "bus" as a whole, or adjust specific sections of the BGM that you wish to be audible.
 
