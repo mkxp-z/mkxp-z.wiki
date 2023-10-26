@@ -87,7 +87,7 @@ Patterns can be applied to a Sprite as an additional way to add effects. Pattern
 
 * `#pattern/#pattern=`: A property, similar to `bitmap`, that points to a Bitmap object to use as the sprite's pattern.
 * `#pattern_blend_type/#pattern_blend_type=`: A property, similar to `blend_type`, indicating the blend mode to use when mixing the pattern with the base Bitmap. It accepts the same values.
-* `#pattern_tile/#pattern_tile=`: A Bolean indicating that the pattern should not be automatically zoomed to fit the rest of the sprite. If you would prefer it the other way, this can be set to false and save a few CPU cycles from doing the math with `#pattern_zoom_x`/`#pattern_zoom_y` yourself.
+* `#pattern_tile/#pattern_tile=`: A Boolean indicating that the pattern should not be automatically zoomed to fit the rest of the sprite. If you would prefer it the other way, this can be set to false and save a few CPU cycles from doing the math with `#pattern_zoom_x`/`#pattern_zoom_y` yourself.
 * `#pattern_opacity/#pattern_opacity=`: An Integer ranging from 0-255, indicating how opaque the pattern should be when mixed over the base bitmap.
 * `#pattern_scroll_x`/`#pattern_scroll_x=`, `#pattern_scroll_y`/`#pattern_scroll_y=`: An Integer specifying the X and Y positions of the pattern.
 * `#pattern_zoom_x`/`#pattern_zoom_x=`, `#pattern_zoom_y`/`#pattern_zoom_y=`: A Float specifying the pattern's scaling values.
