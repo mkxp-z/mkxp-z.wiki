@@ -34,3 +34,26 @@ do
 	pbxproj show --target "${TARGET}" ./ -f
 done
 ```
+
+# Adding shaders on macOS
+
+Similar to the above, this is the script I used to add the `bicubic` shader to macOS from Linux or Windows:
+
+```
+#!/usr/bin/env python3
+
+from pbxproj import XcodeProject
+from pbxproj.pbxextensions import FileOptions
+
+project = XcodeProject.load('./project.pbxproj')
+
+project._FILE_TYPES['.frag'] = ('sourcecode.glsl', 'PBXCopyFilesBuildPhase')
+
+group = project.get_or_create_group('Shaders')
+
+options = FileOptions(create_build_files=True, weak=False, embed_framework=False, code_sign_on_copy=True)
+
+project.add_file('../shader/bicubic.frag', target_name='Assets', force=False, tree='<group>', parent=group, file_options=options)
+
+project.save()
+```
