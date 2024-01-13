@@ -52,6 +52,12 @@ start .
 
 First, install the tools necessary to build all the dependencies:
 
+**Fedora 38**
+
+```bash
+sudo dnf install git @development-tools gcc g++ libstdc++-static cmake meson autoconf automake libtool pkg-config ruby bison zlib-devel bzip2-devel xorg-x11-server-devel libXext-devel mesa-libGL-devel alsa-lib-devel pulseaudio-libs-devel perl-FindBin vim-common
+```
+
 **Ubuntu**
 
 + *18.04*
