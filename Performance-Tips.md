@@ -1,7 +1,7 @@
 If your game is running slowly, here are some suggestions that may help:
 
-* Enable framebuffer blitting. Might cause glitches on buggy GPU drivers.
-* Disable subimage fix. Might cause glitches on buggy GPU drivers.
+* Enable framebuffer blitting.
+* Disable subimage fix.
 * Change smooth scaling. Nearest-neighbor is fastest; bilinear is still quite fast; bicubic is slower; Lanczos3 is even slower; xBRZ is slowest.
 * Decrease the texture scaling factor, framebuffer scaling factor, or atlas scaling factor.
 * Disable high-resolution mode completely.
