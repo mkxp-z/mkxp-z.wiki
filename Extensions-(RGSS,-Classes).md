@@ -12,6 +12,8 @@
 
 In mkxp, Bitmaps have their data stored on the GPU instead of in RAM. This essentially means that *any* modification made to the bitmap is expensive. Each and every one. If you need to make a lot of "draw calls" to a bitmap all at once (like through `#set_pixel`), consider using `#raw_data` to get all of the pixel data as a string, iterate over that, and upload it back through `#raw_data=` when you are done.
 
+mkxp-z supports loading Bitmaps from JXL files.
+
 ## Animation
 
 Bitmaps in mkxp-z can have multiple frames of animation. This is just something that all Bitmaps can do; if it works with a Bitmap (which almost everything graphics-related in RGSS does), it can be animated.
