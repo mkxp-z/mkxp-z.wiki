@@ -30,6 +30,8 @@ Two new functions were added to control BGM volume at any point in time, as well
 
 If a track is provided, then these functions use values specific to the given channel. Otherwise, these two functions use a multiplier that is applied across every track. This way, you can either control the entire BGM "bus" as a whole, or adjust specific sections of the BGM that you wish to be audible.
 
+BGM playback supports FLAC.
+
 # Input
 
 ## Detecting Key States
