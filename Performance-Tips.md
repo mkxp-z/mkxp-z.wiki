@@ -2,7 +2,7 @@ If your game is running slowly, here are some suggestions that may help:
 
 * Enable framebuffer blitting.
 * Disable subimage fix.
-* Change smooth scaling. Nearest-neighbor is fastest; bilinear is still quite fast; bicubic is slower; Lanczos3 is even slower; xBRZ is slowest.
+* Change smooth upscaling/downscaling. Nearest-neighbor is fastest; bilinear is still quite fast; bicubic is slower; Lanczos3 is even slower; xBRZ is slowest.
 * Disable mipmap scaling.
 * Decrease the texture scaling factor, framebuffer scaling factor, or atlas scaling factor.
 * Disable high-resolution mode completely.
