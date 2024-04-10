@@ -57,3 +57,7 @@ project.add_file('../shader/bicubic.frag', target_name='Assets', force=False, tr
 
 project.save()
 ```
+
+# Benchmarking Filesystem Operations
+
+On Linux-based OS's, when testing performance improvements that might be affected by I/O caching, you can run the following command prior to running mkxp-z: `echo 3 | sudo tee /proc/sys/vm/drop_caches`. As the name implies, this will instruct Linux to drop the disk cache, so that you can test your optimizations without interference from whatever caching might have happened during the previous run. Thanks to [Linux ate my RAM!](https://www.linuxatemyram.com/) for the tip.
