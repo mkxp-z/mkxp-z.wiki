@@ -140,6 +140,7 @@ ls_x, ls_y = Input::Controller.axes_left # What is the position of the left stic
 + `.center` will move the window to the center of the screen.
 + Important enough to mention: Because most VX Ace functions are now available to XP and VX modes by default, you can use `.resize_screen` to change the internal screen size and available drawing area.
 + `.resize_screen` doesn't impose an upper limit of 640x480 like Enterbrain's runtime does; you can pick as high a resolution as your GPU can handle.
++ `.frame_rate=` doesn't impose a range of 10 to 120 like Enterbrain's runtime does; you can pick as high a frame rate as your CPU and GPU can handle, or as low as 1 FPS.
 + Certain settings can be adjusted by setting these properties to `true` or `false`:
   + `.fixed_aspect_ratio/.fixed_aspect_ratio=`
   + `.smooth_scaling/.smooth_scaling=`
