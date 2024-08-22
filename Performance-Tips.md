@@ -8,7 +8,7 @@ If your game is running slowly, here are some suggestions that may help:
 * Disable high-resolution mode completely.
 * Switch between loose files and .zip archives. Reports seem to vary on which option is faster.
 * Delete unnecessary loose files (e.g. Git repos that you may have cloned to the game folder).
-* Toggle the path cache. Disabling it may speed up initial boot, while enabling it may speed up in-game latency.
+* Toggle the path cache. Disabling it may speed up initial boot, while enabling it may speed up in-game latency. If the game requires case-insensitivity, you can still speed up initial boot by patching the game with [CaseLinker](https://github.com/Splendide-Imaginarius/caselinker) and then disabling the path cache.
 * Toggle vsync.
 * Toggle frame skip.
 * Toggle MJIT. Theoretically MJIT is faster, but it might actually be slower for some games.
