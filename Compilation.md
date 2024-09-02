@@ -29,7 +29,7 @@ If everything succeeded, all you should need to do now is build mkxp-z itself.
 source vars.sh
 
 # Configure the build
-cd ..; meson build
+cd ..; meson setup build
 
 # Build the thing
 cd build && ninja
@@ -101,7 +101,7 @@ All you should need to do now is build mkxp-z itself.
 source vars.sh
 
 # Configure the build
-cd ..; meson build
+cd ..; meson setup build
 
 # Build the thing
 cd build && ninja
