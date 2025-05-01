@@ -119,12 +119,12 @@ Within the context of this module:
 
 + `.connected?` returns whether or not there is a controller connected in the first place.
 + `name` returns the connected controller's name.
-+ `.pressex?`, `.triggerex?`, `.repeatex?` and `.releaseex?` are just like the parent module's functions of the same name. Here though, they take the names of [SDL_GameControllerButton](https://wiki.libsdl.org/SDL_GameControllerButton)s, without the `SDL_CONTROLLER_BUTTON_` prefix. The integer values also work.
++ `.pressex?`, `.triggerex?`, `.repeatex?` and `.releaseex?` are just like the parent module's functions of the same name. Here though, they take the names of [SDL_GameControllerButton](https://wiki.libsdl.org/SDL2/SDL_GameControllerButton)s, without the `SDL_CONTROLLER_BUTTON_` prefix. The integer values also work.
 + `.power_level`, returns the controller's power level as a symbol. It can be anything from `:MAX`, `:WIRED`, `:HIGH`, `:MEDIUM`, `:LOW`, or `:EMPTY`. It might also just not work, in which case you'll get `:UNKNOWN`. 
 + `.axes_left` returns an array containing the X and Y values of the left stick. `.axes_right` does the same for the right stick. The values are floats that can range from -1 to 1. (-1 is farthest to the left/top)
 + `.axes_trigger` returns an array containing the values of the left and right trigger. The values are floats that can range from 0 to 1. (0 is not pressed at all)
 + `.raw_button_states`, like `Input.raw_key_states`, returns an array of booleans, one for each button in the same order listed by SDL.
-+ `.raw_axes` does a similar thing for the axes, [in this order](https://wiki.libsdl.org/SDL_GameControllerAxis).
++ `.raw_axes` does a similar thing for the axes, [in this order](https://wiki.libsdl.org/SDL2/SDL_GameControllerAxis).
 
 ```rb
 Input::Controller.connected? # There's a controller connected in the first place, right?
