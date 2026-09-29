@@ -2,7 +2,7 @@
 
 mkxp-z is mostly pre-configured with good defaults, especially if you're using the included makefiles to build instead of relying on your platform's package manager. There are obviously still cases where you may want to change them, though.
 
-All of these options can be applied to `meson build` or `meson configure` to customize your build. For instance, to disable HTTPS, you would use `meson build -Dopenssl=false` while setting up the project for the first time, or `meson configure -Dopenssl=false` from the build folder after it's already been configured.
+All of these options can be applied to `meson setup build` or `meson configure` to customize your build. For instance, to disable HTTPS, you would use `meson setup build -Dopenssl=false` while setting up the project for the first time, or `meson configure -Dopenssl=false` from the build folder after it's already been configured.
 
 Make sure to check [Meson's info on build options.](https://mesonbuild.com/Builtin-options.html)
 
