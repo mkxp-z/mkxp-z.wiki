@@ -5,6 +5,8 @@ If your game is running slowly, here are some suggestions that may help:
 * Change smooth upscaling/downscaling. Nearest-neighbor is fastest; bilinear is still quite fast; bicubic is slower; Lanczos3 is even slower; xBRZ is slowest.
 * Disable mipmap scaling.
 * Decrease the texture scaling factor, framebuffer scaling factor, or atlas scaling factor.
+* Set scaling factors that match the output resolution.
+* Set scaling factors that match the replacement image files.
 * Disable high-resolution mode completely.
 * Switch between loose files and .zip archives. Reports seem to vary on which option is faster.
 * Delete unnecessary loose files (e.g. Git repos that you may have cloned to the game folder).
