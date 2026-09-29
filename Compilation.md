@@ -28,8 +28,8 @@ If everything succeeded, all you should need to do now is build mkxp-z itself.
 # Export the variables necessary to find the stuff we built
 source vars.sh
 
-# Configure the build
-cd ..; meson setup build
+# Configure the build; omit "--buildtype release" if you want debuggable (and slower!) binaries
+cd ..; meson setup build --buildtype release
 
 # Build the thing
 cd build && ninja
@@ -100,8 +100,8 @@ All you should need to do now is build mkxp-z itself.
 # Export the variables necessary to find the stuff we built
 source vars.sh
 
-# Configure the build
-cd ..; meson setup build
+# Configure the build; omit "--buildtype release" if you want debuggable (and slower!) binaries
+cd ..; meson setup build --buildtype release
 
 # Build the thing
 cd build && ninja
