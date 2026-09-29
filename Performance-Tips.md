@@ -13,5 +13,6 @@ If your game is running slowly, here are some suggestions that may help:
 * Toggle the path cache. Disabling it may speed up initial boot, while enabling it may speed up in-game latency. If the game requires case-insensitivity, you can still speed up initial boot by patching the game with [CaseLinker](https://github.com/Splendide-Imaginarius/caselinker) and then disabling the path cache.
 * Toggle vsync.
 * Toggle frame skip.
+* Switch the renderer. Vulkan, OpenGL, Direct3D, and Metal will often have different performance on different GPU drivers.
 * Toggle MJIT. Theoretically MJIT is faster, but it might actually be slower for some games.
 * Toggle YJIT. Theoretically YJIT is faster than MJIT, but it still might actually be slower for some games.
