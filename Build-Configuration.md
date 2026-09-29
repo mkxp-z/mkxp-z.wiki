@@ -2,7 +2,7 @@
 
 mkxp-z is mostly pre-configured with good defaults, especially if you're using the included makefiles to build instead of relying on your platform's package manager. There are obviously still cases where you may want to change them, though.
 
-All of these options can be applied to `meson build` or `meson configure` to customize your build. For instance, to disable HTTPS, you would use `meson build -Duse_https=false` while setting up the project for the first time, or `meson configure -Duse_https=false` from the build folder after it's already been configured.
+All of these options can be applied to `meson build` or `meson configure` to customize your build. For instance, to disable HTTPS, you would use `meson build -Dopenssl=false` while setting up the project for the first time, or `meson configure -Dopenssl=false` from the build folder after it's already been configured.
 
 Make sure to check [Meson's info on build options.](https://mesonbuild.com/Builtin-options.html)
 
@@ -15,7 +15,7 @@ Make sure to check [Meson's info on build options.](https://mesonbuild.com/Built
 | `mri_library`       | String  | Name of the Ruby library to link with                                                        | _&lt;empty&gt;_ |
 | `cjk_fallback_font` | Boolean | Whether to use a CJK font \(WenQuanYi Micro Hei\) as the fallback font. \(+4MB\)             | false           |
 | `use_miniffi`       | Boolean | Whether to include the MiniFFI \(Win32API\) Ruby module.                                     | true            |
-| `enable-https`      | Boolean | Whether to enable support for HTTPS. Requires OpenSSL to be installed.                       | true            |
+| `openssl`           | Boolean | Whether to enable support for HTTPS requests using OpenSSL.                                  | true            |
 | `workdir_current`   | Boolean | Whether to keep the current directory on startup.                                            | false           |
 | `appimagekit_path`  | String  | **\(Linux Only\)** Location of AppImageTool. Used when forming an AppImage.                  | _&lt;empty&gt;_ |
 | `steamworks_path`   | String  | Location of the Steamworks API SDK. Fill this if you want to include the `SteamLite` module. | _&lt;empty_&gt; |
