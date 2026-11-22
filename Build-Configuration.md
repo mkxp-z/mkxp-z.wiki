@@ -10,9 +10,6 @@ Make sure to check [Meson's info on build options.](https://mesonbuild.com/Built
 | Option              | Type    | Description                                                                                  | Default         |
 | :------------------ | :------ | :------------------------------------------------------------------------------------------- | :-------------- |
 | `mri_version`       | String  | Version of Ruby (MRI) to link with                                                           | 3.1             |
-| `mri_includes`      | String  | Path to Ruby includes for manual setup                                                       | _&lt;empty&gt;_ |
-| `mri_libpath`       | String  | Path to Ruby libraries for manual setup                                                      | _&lt;empty&gt;_ |
-| `mri_library`       | String  | Name of the Ruby library to link with                                                        | _&lt;empty&gt;_ |
 | `cjk_fallback_font` | Boolean | Whether to use a CJK font \(WenQuanYi Micro Hei\) as the fallback font. \(+4MB\)             | false           |
 | `use_miniffi`       | Boolean | Whether to include the MiniFFI \(Win32API\) Ruby module.                                     | true            |
 | `openssl`           | Boolean | Whether to enable support for HTTPS requests using OpenSSL.                                  | true            |
